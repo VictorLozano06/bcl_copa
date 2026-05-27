@@ -1,0 +1,27 @@
+# Secrets and local env files
+.env
+*.env
+*.env.*
+!/api/.env.example
+
+# Database dumps and deploy exports
+*.sql
+*.zip
+HOSTINGER_UPLOAD_*/
+DEPLOY_TO_HOSTINGER/
+dist_hostinger/
+clean_export/
+scratch/
+
+# Frontend build and dependencies
+node_modules/
+client/node_modules/
+client/dist/
+/package-lock.json
+client/build*.log
+*.log
+*.bak
+
+# Common local files
+.DS_Store
+Thumbs.db
