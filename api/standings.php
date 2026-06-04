@@ -35,8 +35,7 @@ $sql = "SELECT
         WHERE et.id_temporada = :id_temporada
         AND (f.tipo IS NULL OR f.tipo = 'liga')
         GROUP BY et.id_equipo_temporada, e.nombre, e.escudo_url, e.color_principal
-        ORDER BY puntos DESC, diferencia_goles DESC, goles_favor DESC
-        LIMIT 36";
+        ORDER BY puntos DESC, diferencia_goles DESC, goles_favor DESC";
 
 try {
     $stmt = $conn->prepare($sql);
